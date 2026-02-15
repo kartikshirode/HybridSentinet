@@ -1,0 +1,50 @@
+{
+  "Simple LSTM": {
+    "train_time_s": 626.32,
+    "epochs_trained": 7,
+    "best_val_loss": 0.6901,
+    "best_val_acc": 0.518,
+    "final_train_acc": 0.5279,
+    "final_val_acc": 0.516
+  },
+  "BiLSTM": {
+    "train_time_s": 1264.89,
+    "epochs_trained": 6,
+    "best_val_loss": 0.3281,
+    "best_val_acc": 0.8712,
+    "final_train_acc": 0.9699,
+    "final_val_acc": 0.8516
+  },
+  "TextCNN": {
+    "train_time_s": 103.17,
+    "epochs_trained": 6,
+    "best_val_loss": 0.3159,
+    "best_val_acc": 0.8736,
+    "final_train_acc": 0.9993,
+    "final_val_acc": 0.8736
+  },
+  "CNN-LSTM": {
+    "train_time_s": 567.46,
+    "epochs_trained": 12,
+    "best_val_loss": 0.3499,
+    "best_val_acc": 0.878,
+    "final_train_acc": 0.9731,
+    "final_val_acc": 0.8728
+  },
+  "CNN-BiLSTM": {
+    "train_time_s": 422.1,
+    "epochs_trained": 6,
+    "best_val_loss": 0.3118,
+    "best_val_acc": 0.8744,
+    "final_train_acc": 0.9907,
+    "final_val_acc": 0.87
+  },
+  "HybridSentinet (Proposed)": {
+    "train_time_s": 1747.87,
+    "epochs_trained": 7,
+    "best_val_loss": 0.3542,
+    "best_val_acc": 0.8924,
+    "final_train_acc": 0.996,
+    "final_val_acc": 0.866
+  }
+}

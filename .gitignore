@@ -24,16 +24,20 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Project outputs
-data/
-saved_models/
-results/
-figures/
+# Project artifacts
+# Keep: results/ and figures/ for internship evidence on GitHub
+# Ignore: heavy/reproducible assets
+data/*
+saved_models/*
+
+# Keep folder placeholders (if created)
+!data/.gitkeep
+!saved_models/.gitkeep
 
 # Jupyter
 .ipynb_checkpoints/
 
-# TensorFlow / Keras
+# TensorFlow / Keras model artifacts
 *.h5
 *.keras
 *.pb

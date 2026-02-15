@@ -1,0 +1,37 @@
+{
+  "Simple LSTM": {
+    "b": 10991,
+    "c": 1566,
+    "statistic": 7072.6906,
+    "p_value": 0.0,
+    "significant": true
+  },
+  "BiLSTM": {
+    "b": 1399,
+    "c": 929,
+    "statistic": 94.485,
+    "p_value": 0.0,
+    "significant": true
+  },
+  "TextCNN": {
+    "b": 1350,
+    "c": 1055,
+    "statistic": 35.9401,
+    "p_value": 0.0,
+    "significant": true
+  },
+  "CNN-LSTM": {
+    "b": 2180,
+    "c": 1037,
+    "statistic": 405.3976,
+    "p_value": 0.0,
+    "significant": true
+  },
+  "CNN-BiLSTM": {
+    "b": 1220,
+    "c": 868,
+    "statistic": 59.0043,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

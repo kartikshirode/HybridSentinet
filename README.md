@@ -82,6 +82,22 @@ HybridSentinet/
 └── saved_models/          # Trained model weights
 ```
 
+## GitHub Submission (Internship)
+
+This repository is configured to keep the files that prove your work and results.
+
+### Kept on GitHub
+- Source code files (`*.py`)
+- `README.md` and `requirements.txt`
+- `results/` (CSV logs, evaluation JSON, comparison tables)
+- `figures/` (plots used in report/presentation)
+
+### Excluded from GitHub
+- `data/` raw/downloaded dataset files
+- `saved_models/` trained model weight files (`*.keras`, `*.h5`)
+
+If you need to share model weights, use Git LFS or provide a cloud link in your report.
+
 ## Models Compared
 
 | # | Model | Description |
